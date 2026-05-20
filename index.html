@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lit Connects | Learning Portal</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo-link" onclick="showHome()">
+            <div class="logo-container">
+                <img src="logo.png" alt="Lit Connects Logo" class="nav-logo-img">
+                <div class="logo">Lit Connects</div>
+            </div>
+        </a>
+        
+        <div class="menu-toggle" id="mobile-menu" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <ul class="nav-links" id="nav-list">
+            <li><a href="#" onclick="showHome()">Home</a></li>
+            <li><a href="#" onclick="showAuthorsPage()">Authors</a></li>
+            <li><a href="#" onclick="showAboutPage()">About</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="heroSection">
+        <div class="hero-content">
+            <h1>Welcome to Lit Connects!</h1>
+            <p>Where Literature meets Technology and Culture</p>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search..." onkeyup="searchResources()">
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <button id="backBtn" class="btn" style="display:none; margin-bottom: 20px;" onclick="showHome()">← Back</button>
+
+        <div class="filter-container" id="filterContainer">
+            <button class="btn active" id="btn-all" onclick="filterResources('all')">All</button>
+            <button class="btn" id="btn-poems" onclick="filterResources('poems')">Poems</button>
+            <button class="btn" id="btn-stories" onclick="filterResources('stories')">Stories</button>
+            <button class="btn" id="btn-drama" onclick="filterResources('drama')">Drama</button>
+        </div>
+
+        <div class="resource-grid" id="resourceGrid"></div>
+    </main>
+
+   <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <a href="#" class="logo-link" onclick="showHome()">
+                <div class="logo-container" style="margin-bottom: 15px;">
+                    <img src="logo.png" alt="Logo" class="nav-logo-img" style="height: 35px; width: 35px;">
+                    <h3 class="footer-logo" style="margin: 0;">Lit Connects</h3>
+                </div>
+            </a>
+            <p>Providing quality literary resources for the community.</p>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#" onclick="showHome()">Home</a></li>
+                <li><a href="#" onclick="showAuthorsPage()">Authors</a></li>
+                <li><a href="#" onclick="showAboutPage()">About</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+            <div class="social-icons">
+                <a href="mailto:litconnectskyc@gmail.com" title="Gmail"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.facebook.com/share/14VPGXxW1EV/" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/lit.connects?igsh=YjkzaHRwNjV1dWho" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/@litconnects?si=21vR4CbuuilXAf-r" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p style="margin-top: 15px; font-size: 0.8rem; opacity: 0.7;">Polangui, Albay, Philippines</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Lit Connects | Designed for the community</p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

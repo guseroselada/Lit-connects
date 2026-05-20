@@ -1,0 +1,417 @@
+/* --- Global Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body { 
+    background-color: #f0f4f2; 
+    color: #2d3436;
+    line-height: 1.6;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1b4332; 
+    color: white;
+    padding: 1rem 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    transition: opacity 0.3s ease;
+}
+
+.logo-link:hover {
+    opacity: 0.8;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-logo-img {
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #d8f3dc;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.nav-links { 
+    display: flex; 
+    list-style: none; 
+}
+
+.nav-links li a {
+    color: #d8f3dc;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover { 
+    color: #ffffff; 
+}
+
+/* --- Hero Section --- */
+.hero {
+    height: 550px;
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), 
+        url('cover.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 { 
+    font-size: 3.1rem;
+    margin-bottom: 10px; 
+    color: #e8ead5; 
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+/* --- Search Container Center Fix --- */
+.search-container {
+    margin: 25px auto 0 auto; /* Added 'auto' to left/right margins */
+    width: 100%;
+    max-width: 500px;
+    display: flex;            /* Added this */
+    justify-content: center;   /* Added this */
+}
+
+#searchInput {
+    width: 100%;
+    padding: 15px 25px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* --- Layout Container --- */
+.container { 
+    padding: 40px 8%; 
+}
+
+/* --- Filter Controls --- */
+.filter-container {
+    margin-bottom: 40px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 28px;
+    border: 1px solid #b7e4c7;
+    border-radius: 50px;
+    background: white;
+    color: #2d6a4f;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn.active, .btn:hover {
+    background: #40916c;
+    color: white;
+    border-color: #40916c;
+}
+
+/* --- Resource Grid & Cards --- */
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 35px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover { 
+    transform: translateY(-10px); 
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1); 
+}
+
+.card-image { 
+    width: 100%; 
+    height: 420px; 
+    background-color: #e9edc9; 
+    overflow: hidden; 
+}
+
+.card-image img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    transition: transform 0.5s ease;
+}
+
+.card-content { 
+    padding: 20px; 
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* --- Badges & Buttons --- */
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    width: fit-content;
+}
+
+.badge.poems { background: #d8f3dc; color: #1b4332; }
+.badge.stories { background: #fefae0; color: #bc6c25; }
+.badge.drama { background: #e9edc9; color: #606c38; }
+
+.view-btn {
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    background: #74c69d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* --- Footer Styles (Updated for Left Alignment) --- */
+.footer {
+    background-color: #1e311d; 
+    color: #bdc3c7; 
+    padding: 50px 8% 20px;
+    margin-top: 60px;
+    border-top: 4px solid #162415;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left; /* Alignment Fix */
+}
+
+.footer-section h3 {
+    color: #ffffff;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    position: relative;
+    text-align: left;
+}
+
+.footer-section h3::after {
+    content: '';
+    width: 30px;
+    height: 2px;
+    background: #40916c;
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.footer-section ul li a {
+    color: #bdc3c7;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: flex-start; /* Alignment Fix */
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.social-icons a {
+    color: #bdc3c7;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.social-icons a[title="Gmail"]:hover { color: #ea4335; }
+.social-icons a[title="Facebook"]:hover { color: #1877f2; }
+.social-icons a[title="Instagram"]:hover { color: #e4405f; }
+
+/* Find this block and update text-align */
+.footer-bottom {
+    text-align: center; /* Changed from left to center */
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #2d3d2d;
+    font-size: 0.8rem;
+    color: #7f8c8d;
+}
+
+/* --- Author Profile Styles --- */
+.author-detail-wrapper {
+    background: #1e1e1e;
+    padding: 40px;
+    border-radius: 15px;
+    border-top: 6px solid #d4ef10;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    color: #eee;
+}
+
+.profile-top-section {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 10px;
+}
+
+.profile-photo-square {
+    width: 120px;
+    height: 120px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 2px solid #333;
+}
+
+.profile-photo-square img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-header-text h1 {
+    color: #ffffff;
+    font-size: 2.2rem;
+    margin: 0;
+}
+
+.profile-bio-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #ccc;
+    text-align: justify;
+}
+
+/* --- RESPONSIVE STYLES --- */
+.menu-toggle {
+    display: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: #1a1a1a;
+        padding: 20px 0;
+        text-align: center;
+        z-index: 1000;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        margin: 15px 0;
+    }
+
+    .hero h1 { font-size: 1.8rem; }
+    .container { padding: 40px 5%; }
+
+    .filter-container {
+        overflow-x: auto;
+        white-space: nowrap;
+        justify-content: flex-start;
+        padding-bottom: 10px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: left; /* Ensures consistency even on mobile */
+    }
+
+    .logo-container {
+        justify-content: flex-start;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-top-section {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+.social-icons a[title="YouTube"]:hover {
+    color: #ff0000; /* YouTube Brand Color */
+}
